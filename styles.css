@@ -1,0 +1,195 @@
+body{
+    background-image: url(images/img1.jpg);
+    background-position:top center;
+    background-repeat: no-repeat;
+    justify-content: justify;
+    
+} 
+
+
+nav{
+    border: 1px solid red;
+    background-color: lightblue;
+}
+
+nav ul{
+    list-style-type: none;
+    display: flex;
+    justify-content: space-evenly;
+    padding: 5px;
+    margin: 10px;
+
+}
+
+nav ul li a{
+    color: red;
+    font-size: 20px;
+    text-decoration: none;
+    border: solid none;
+}
+
+#curr a{
+    color: cadetblue;
+    background-color: chocolate;
+}
+
+ nav ul li a:active{
+    color: white;
+}
+     
+nav ul li a:hover{
+    border: solid 1px none;
+    border-radius: 20px;
+    background-color:black;
+    padding: 10px;
+}
+
+.font2{
+    font-size: 30px;
+    font-style: normal;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: rgb(243, 164, 60);
+    margin-bottom: 0px;
+    margin-top: 0px;
+    text-align: left;
+}
+
+.HH{
+    width: 70%;
+    float: left;
+    border: none;
+    position: relative;
+    left: 400px;
+    top: 80px;
+     
+}
+.HH1{
+    color: blue;
+    text-align:justify;
+    font-size: 20px;
+    position: relative;
+    left: -900px;
+    top: 270px;
+
+}
+
+ul li a{
+    text-decoration: none;
+    text-align: justify;
+}
+
+.HH2{
+    font-size: 30px;
+    font-family: Georgia, 'Times New Roman', Times, serif; 
+    font-weight: bold; color: red;
+}
+.FF1{
+    
+    color: red;
+    /* margin:600px  20px 0 10px; */
+    position: relative;
+    left: -900px;
+    top: 250px;
+
+
+}
+
+
+.FF4{
+    border: solid 1px none;
+    background-color: coral;
+    width: 430px;
+    height: 370px;
+    border-radius: 20px;
+    position: relative;
+    left: 260px;
+    top: -40px;
+
+}
+.FF5{
+    border: solid 1px none;
+    background-color: burlywood;
+    border-radius: 30px;
+    width: 650px;
+    height: 190px;
+    position: relative;
+    left: 690px;
+    top: -230px;
+
+
+}
+.flip1{
+    
+    display: flex;
+    background-color:black;
+    justify-content: center;
+    padding: 10px;
+    margin-top: 400px;
+    /* margin-bottom: 10px; */
+    /* margin-left: 0px;    */
+}
+
+.flip2{
+    display: flex;
+    background-color:black;
+    justify-content: center;
+    padding: 10px;
+    margin-top: 200px;
+
+}
+
+.flip3{
+    padding: 0px;
+    background-color:grey;  
+    margin: 10px;
+    justify-content: center;
+
+}
+
+.flip4{
+    color:red;
+    text-align: center;
+    text-decoration: cadetblue;
+    font-size: 20px; 
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: bold;
+    
+}
+.flip5{
+    border: solid 1px none;
+    background-color: cadetblue;
+    width: 1338px;
+    height: 300px;
+}
+.flip6{
+    list-style-type: none;
+    text-align: center;
+
+}
+
+.flip7{
+    color: black;
+    text-decoration: none;
+
+
+}
+.swiper{
+    width: 95%;
+    margin-top: -225px;
+    margin-bottom: -30px;
+    
+}
+.swiper img{
+    height: 80%
+}
+
+
+/* .G10{ */
+    border: solid 1px blue;
+    border-radius: 20px;
+    height: 450px;
+    background-color:lightblue;
+    position: relative;
+    top: -230px;
+
+}
